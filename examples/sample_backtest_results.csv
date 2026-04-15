@@ -1,0 +1,4 @@
+match_id,home_team,away_team,date_unix,market_odds_over25,total_xg_prematch,avg_goals_prematch,provider_over25_probability,actual_goals,over_probability_from_xg,over_probability_from_avg,implied_odds_from_xg,implied_odds_from_avg,implied_odds_from_provider,signal_xg,signal_avg,signal_provider,consensus_score,consensus_signal,stake,gross_return,profit,cumulative_profit
+1,Team A,Team B,1713139200,2.1,3.0,2.8,0.55,4,0.5768099188731564,0.5305463165333175,1.7336733771041573,1.8848495764407056,1.818181818181818,True,True,True,3,True,1.0,2.1,1.1,1.1
+3,Team E,Team F,1713312000,2.3,3.4,3.1,0.6,5,0.6602601118038804,0.5988368526853677,1.5145546158587782,1.669903907075348,1.6666666666666667,True,True,True,3,True,1.0,2.3,1.2999999999999998,2.4
+5,Team I,Team J,1713484800,2.05,2.9,2.7,0.53,3,0.5540368014428195,0.5063755089265384,1.804934252374221,1.974819047074161,1.8867924528301885,True,True,True,3,True,1.0,2.05,1.0499999999999998,3.4499999999999997

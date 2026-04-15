@@ -1,0 +1,10 @@
+pandas
+requests
+scipy
+python-dotenv
+pytest
+pandas
+requests
+scipy
+python-dotenv
+pytest

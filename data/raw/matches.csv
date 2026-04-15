@@ -1,0 +1,6 @@
+match_id,home_team,away_team,date_unix,market_odds_over25,total_xg_prematch,avg_goals_prematch,provider_over25_probability,actual_goals
+1,Team A,Team B,1713139200,2.10,3.0,2.8,0.55,4
+2,Team C,Team D,1713225600,1.75,2.1,2.0,0.48,1
+3,Team E,Team F,1713312000,2.30,3.4,3.1,0.60,5
+4,Team G,Team H,1713398400,1.90,2.4,2.5,0.50,2
+5,Team I,Team J,1713484800,2.05,2.9,2.7,0.53,3
